@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Medine Karabacak</title>
+  <meta name="description" content="Web geliştirme ve teknoloji üzerine yazılar: mobile-first CSS, semantic HTML ve yapay zekâ ile kod yazmak.">
+  <meta name="author" content="Medine Karabacak">
+  <link rel="canonical" href="https://m3doflix.github.io/WTT-kisisel-web-site/blog.html">
+  <link rel="alternate" hreflang="tr" href="https://m3doflix.github.io/WTT-kisisel-web-site/blog.html">
+  <link rel="alternate" hreflang="en" href="https://m3doflix.github.io/WTT-kisisel-web-site/en/blog.html">
+  <link rel="alternate" hreflang="x-default" href="https://m3doflix.github.io/WTT-kisisel-web-site/blog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Medine Karabacak">
+  <meta property="og:title" content="Blog | Medine Karabacak">
+  <meta property="og:description" content="Web geliştirme ve teknoloji üzerine yazılar: mobile-first CSS, semantic HTML ve yapay zekâ ile kod yazmak.">
+  <meta property="og:url" content="https://m3doflix.github.io/WTT-kisisel-web-site/blog.html">
+  <meta property="og:image" content="https://m3doflix.github.io/WTT-kisisel-web-site/assets/img/og/og-image.jpg">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f0f14">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="wordmark" href="index.html" aria-label="Medine Karabacak, anasayfa">
+      <span class="wordmark__mark" aria-hidden="true">M</span><span>medine</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__icon" aria-hidden="true"></span>Menü
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">Anasayfa</a></li>
+        <li><a class="site-nav__link" href="hakkimda.html">Hakkımda</a></li>
+        <li><a class="site-nav__link" href="projeler.html">Projeler</a></li>
+        <li><a class="site-nav__link" href="blog.html" aria-current="page">Blog</a></li>
+        <li><a class="site-nav__link" href="galeri.html">Galeri</a></li>
+        <li><a class="site-nav__link" href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+    <a class="lang-switch" href="en/blog.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+  </div>
+</header>
+
+<main id="main">
+<header class="page-hero">
+  <div class="container">
+    <h1>Blog</h1>
+    <p class="page-hero__lead">Öğrendiklerimi yazıya döküyorum. Web geliştirme, tasarım ve yazılım araçları üzerine notlar.</p>
+  </div>
+</header>
+
+<section class="section" aria-label="Yazılar">
+  <div class="container">
+    <ul class="post-list">
+      <li class="post-card">
+        <time datetime="2026-11-26">26 Kasım 2026</time>
+        <h2><a href="blog/yapay-zeka-ile-kod-yazmak.html">Yapay zekâ ile kod yazmak: bu siteyi yaparken öğrendiklerim</a></h2>
+        <p>Bir yapay zekâ asistanıyla çalışırken plan, kural dosyası ve kontrol adımları neden kodun kendisi kadar önemli?</p>
+      </li>
+      <li class="post-card">
+        <time datetime="2026-11-20">20 Kasım 2026</time>
+        <h2><a href="blog/semantic-html.html">Semantic HTML: hem insanlar hem makineler için yazmak</a></h2>
+        <p>header, nav, main, article... Doğru etiketi seçmek ekran okuyuculara, arama motorlarına ve yapay zekâ araçlarına nasıl yardım eder?</p>
+      </li>
+      <li class="post-card">
+        <time datetime="2026-11-14">14 Kasım 2026</time>
+        <h2><a href="blog/mobile-first-css.html">Mobile-first CSS: neden küçük ekrandan başlıyorum?</a></h2>
+        <p>Önce telefonu tasarlayıp sonra genişletmek, daha az ve daha temiz CSS yazmamı sağlıyor. İşte nasıl.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <a class="site-footer__cta" href="iletisim.html">Bir fikrin mi var? Yaz bana.</a>
+    <div class="site-footer__grid">
+      <p>&copy; <span data-year>2026</span> Medine Karabacak. Tüm hakları saklıdır.</p>
+      <nav aria-label="Alt menü">
+        <ul class="site-footer__links">
+          <li><a href="index.html">Anasayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

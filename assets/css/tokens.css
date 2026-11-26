@@ -1,0 +1,76 @@
+/* =========================================================
+   Tasarım sistemi — "Dijital Atölye"
+   Renk, tipografi, boşluk ve hareket değerleri yalnızca buradan gelir.
+   ========================================================= */
+:root {
+  /* Renkler */
+  --ink: #0f0f14;          /* ana zemin */
+  --surface: #17181e;      /* kart / panel */
+  --surface-2: #1f2028;    /* panel üst katmanı */
+  --line: #2c2e37;         /* çizgi, kenarlık */
+  --paper: #f3f0e8;        /* ana metin, açık bölüm zemini */
+  --muted: #9a9ca6;        /* ikincil metin (ink üzerinde AA) */
+  --muted-dark: #5b5d66;   /* ikincil metin (paper üzerinde AA) */
+  --volt: #d4ff3a;         /* birincil vurgu */
+  --coral: #ff6b4a;        /* ikincil vurgu */
+  --coral-ink: #b8391a;    /* ikincil vurgu, açık zeminde (AA 5:1) */
+  --danger: #ff8a73;       /* form hataları (ink üzerinde) */
+
+  /* Tipografi */
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  /* Akışkan tip ölçeği (~1.25 oran) */
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1: clamp(1.25rem, 1.15rem + 0.45vw, 1.5rem);
+  --step-2: clamp(1.56rem, 1.38rem + 0.9vw, 2.1rem);
+  --step-3: clamp(1.95rem, 1.6rem + 1.75vw, 3rem);
+  --step-4: clamp(2.44rem, 1.8rem + 3.2vw, 4.25rem);
+  --step-hero: clamp(3rem, 1.4rem + 7vw, 6rem);
+
+  --leading-tight: 0.95;
+  --leading-snug: 1.2;
+  --leading-body: 1.6;
+  --measure: 66ch;
+
+  /* Boşluk (4px taban) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --section: clamp(4rem, 3rem + 5vw, 8rem);
+  --gutter: clamp(1.25rem, 0.8rem + 2.5vw, 3rem);
+  --max-width: 76rem;
+
+  /* Biçim */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --shadow-layer: 0 18px 40px -18px rgb(0 0 0 / 0.65);
+
+  /* Hareket */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 320ms;
+  --dur-slow: 700ms;
+
+  --header-h: 4.25rem;
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+    --dur-slow: 0ms;
+  }
+}

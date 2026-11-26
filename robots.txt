@@ -1,0 +1,6 @@
+# Not: GitHub Pages proje sitesinde arama motorları robots.txt'yi alan adının kökünde arar.
+# Site kendi alan adına taşınırsa bu dosya kökte çalışır.
+User-agent: *
+Allow: /
+
+Sitemap: https://m3doflix.github.io/WTT-kisisel-web-site/sitemap.xml
